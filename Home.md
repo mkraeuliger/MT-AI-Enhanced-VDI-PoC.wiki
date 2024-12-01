@@ -28,6 +28,9 @@ This repository contains the code and relevant documentation for the artifact de
    - Builds, trains, and deploys machine learning models to predict and optimize resource allocation.
    - Enables proactive resource management and scaling decisions based on predictive analytics.
 
+https://www.youtube.com/watch?v=22tVWwmTie8
+
+
 ## Result
 https://github.com/user-attachments/assets/398e426d-a019-484e-8aee-73cb829a3190
  
